@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:social_media_app/app/configs/colors.dart';
-import 'package:social_media_app/app/configs/theme.dart';
+import 'package:popup_app/app/configs/colors.dart';
+import 'package:popup_app/app/configs/theme.dart';
 
 void customBottomSheetComments(BuildContext context) => showModalBottomSheet(
       context: context,
@@ -144,7 +144,7 @@ Padding _buildCommentCardSheet(
                     ElevatedButton(
                       style: ElevatedButton.styleFrom(
                         minimumSize: const Size(12, 38),
-                        primary: AppColors.backgroundColor,
+                        backgroundColor: AppColors.backgroundColor,
                         elevation: 0,
                         shape: RoundedRectangleBorder(
                           borderRadius: BorderRadius.circular(

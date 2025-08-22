@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "title": "Glow Paint Party",
+    "location": "Student Union - Main Hall",
+    "rsvpCount": 247,
+    "countdown": "12:30",
+    "tags": ["party", "music", "free"],
+    "gradient": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)"
+  },
+  {
+    "id": 2,
+    "title": "Free Tacos & Study Session",
+    "location": "Library - Study Commons",
+    "rsvpCount": 89,
+    "countdown": "45:20",
+    "tags": ["food", "study"],
+    "gradient": "linear-gradient(135deg, #f093fb 0%, #f5576c 100%)"
+  },
+  {
+    "id": 3,
+    "title": "Pickup Basketball",
+    "location": "Rec Center - Court 2",
+    "rsvpCount": 12,
+    "countdown": "08:15",
+    "tags": ["sports", "casual"],
+    "gradient": "linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)"
+  },
+  {
+    "id": 4,
+    "title": "Coffee & Code Meetup",
+    "location": "Engineering Building",
+    "rsvpCount": 34,
+    "countdown": "25:45",
+    "tags": ["tech", "coffee"],
+    "gradient": "linear-gradient(135deg, #43e97b 0%, #38f9d7 100%)"
+  },
+  {
+    "id": 5,
+    "title": "Pizza Night Social",
+    "location": "Dining Hall West",
+    "rsvpCount": 156,
+    "countdown": "02:15",
+    "tags": ["food", "social", "party"],
+    "gradient": "linear-gradient(135deg, #fa709a 0%, #fee140 100%)"
+  },
+  {
+    "id": 6,
+    "title": "Open Mic Night",
+    "location": "Campus Coffee Shop",
+    "rsvpCount": 67,
+    "countdown": "18:30",
+    "tags": ["music", "arts", "performance"],
+    "gradient": "linear-gradient(135deg, #a8edea 0%, #fed6e3 100%)"
+  },
+  {
+    "id": 7,
+    "title": "Group Study - Calculus",
+    "location": "Mathematics Building",
+    "rsvpCount": 23,
+    "countdown": "35:00",
+    "tags": ["study", "academic"],
+    "gradient": "linear-gradient(135deg, #d299c2 0%, #fef9d7 100%)"
+  },
+  {
+    "id": 8,
+    "title": "Volleyball Tournament",
+    "location": "Beach Courts",
+    "rsvpCount": 98,
+    "countdown": "06:45",
+    "tags": ["sports", "tournament", "outdoor"],
+    "gradient": "linear-gradient(135deg, #89f7fe 0%, #66a6ff 100%)"
+  }
+]
